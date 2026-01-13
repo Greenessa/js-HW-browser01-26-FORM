@@ -1,0 +1,56 @@
+body {
+    color: black;
+}
+
+.btn {
+    margin-top: 14%;
+    margin-left: 3%;
+    padding: 1%;
+    background-color: red;
+    color: white;
+    font-size: large;
+    position: relative;
+    border-radius: 15px;
+}
+
+.container {
+    border-width: 1px;
+    border-color: blueviolet;
+    border-style: dashed;
+    border-radius: 15px;
+    position: absolute;
+    width: 22%;
+    height: 20%;
+    color:cornflowerblue;
+    font-style: italic;
+    left: 3%;
+    box-shadow: 0 5px 20px 0 rgba(0, 0, 0, 0.1);
+    z-index: 999;
+}
+
+.popover {
+    border-top: 1px  blueviolet dashed;
+    padding: 10px;
+}
+
+.name {
+    text-align: center;
+    color:blue;
+    margin: 0%;
+    padding: 4px 0 4px 0;
+    background-color: rgb(160, 198, 231);
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+
+}
+
+.container .popover::after {
+    content: " ";
+    position: absolute;
+    top: 100%; /* Внизу подсказки */
+    left: 50%;
+    margin-left: -10px;
+    border-width: 10px;
+    border-style: dashed;
+    border-color:rgb(160, 198, 231) transparent transparent transparent;
+  }
